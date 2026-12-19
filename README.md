@@ -125,7 +125,7 @@
 
 
 
-<h2 align="left">📈 Contribution Activity</h2>
+<!-- <h2 align="left">📈 Contribution Activity</h2>
 
 <p align="center">
   <img
@@ -133,7 +133,7 @@
     width="95%"
     alt="Contribution Activity Graph"
   />
-</p>
+</p> -->
 
 
 
