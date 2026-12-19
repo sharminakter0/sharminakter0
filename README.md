@@ -138,29 +138,36 @@
 <h2 align="center">🚀 Let's Build Something Together!</h2>
 
 <p align="center">
-  I'm always excited to explore new technologies, build meaningful projects, and collaborate with passionate developers.
-</p>
-
-<p align="center">
-  <b>Have an idea or an interesting project?</b><br/>
-  Let's connect and create something amazing together!
-</p>
-
-<p align="center">
-  <a href="https://sharminaktercode.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-8957E5?style=for-the-badge" alt="Portfolio"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=8957E5&center=true&vCenter=true&width=580&lines=Have+an+idea+or+an+interesting+project%3F;Let's+connect+and+create+something+amazing!;Keep+Learning+%E2%80%A2+Keep+Building+%E2%80%A2+Keep+Growing" alt="Typing SVG" />
   </a>
+</p>
+
+<p align="center">
+  I'm always excited to explore new technologies, build meaningful projects,<br/>
+  and collaborate with passionate developers.
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://sharminaktercode.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  &nbsp;
   <a href="mailto:sharminakter0sr@gmail.com">
-    <img src="https://img.shields.io/badge/📩_Contact_Me-24292F?style=for-the-badge" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://www.linkedin.com/in/sharmin-akter0s/" target="_blank">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/sharmin-akter0s/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
-<p align="center">
-  <i>💜 Keep Learning • Keep Building • Keep Growing</i>
-</p>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,100:0A66C2&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&fontAlignY=70" width="100%" alt="Footer Wave"/>
+
 
 
 
