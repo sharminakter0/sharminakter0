@@ -136,6 +136,15 @@
 </p> -->
 
 
+\<h2 align="center">🚀 Let's Build Something Together!\</h2>
+
+\<p align="center">   I'm always excited to explore new technologies, build meaningful projects, and collaborate with passionate developers. \</p>
+
+\<p align="center">   \<b>Have an idea or an interesting project?\</b>\<br/>   Let's connect and create something amazing together! \</p>
+
+\<p align="center">   \<a href="[https://sharminaktercode.netlify.app/](https://sharminaktercode.netlify.app/)">     \<img src="[https://img.shields.io/badge/🌐\_Visit_My_Portfolio-8957E5?style=for-the-badge](https://img.shields.io/badge/🌐_Visit_My_Portfolio-8957E5?style=for-the-badge)" alt="Portfolio"/>   \</a>   \<a href="mailto\:sharminakter0sr\@gmail.com">     \<img src="[https://img.shields.io/badge/📩\_Contact_Me-24292F?style=for-the-badge](https://img.shields.io/badge/📩_Contact_Me-24292F?style=for-the-badge)" alt="Email"/>   \</a>   \<a href="[https://www.linkedin.com/in/sharmin-akter0s/](https://www.linkedin.com/in/sharmin-akter0s/)">     \<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
+
+
 
 
 <p align="center">
